@@ -1,0 +1,39 @@
+<svg viewBox="0 0 840 242" width="840" height="242" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="expBg" x1="0" y1="0" x2="840" y2="242" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161124"/>
+      <stop offset="100%" stop-color="#111626"/>
+    </linearGradient>
+    <linearGradient id="tlGrad" x1="36" y1="68" x2="36" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#3B1E6D"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="838.5" height="240.5" rx="12" fill="url(#expBg)" stroke="#3B1E6D" stroke-width="1.5"/>
+
+  <text x="26" y="32" fill="#A855F7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">03 // EXPERIENCE</text>
+  <line x1="26" y1="44" x2="814" y2="44" stroke="#3B1E6D" stroke-opacity="0.7"/>
+
+  <!-- Vertical Timeline Line -->
+  <line x1="36" y1="70" x2="36" y2="206" stroke="url(#tlGrad)" stroke-width="2"/>
+
+  <!-- SiDi Manaus -->
+  <circle cx="36" cy="72" r="5" fill="#38BDF8"/>
+  <text x="54" y="76" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700">Software Developer Jr <tspan fill="#A855F7">@ SiDi Manaus</tspan><tspan fill="#64748B" font-weight="400">  (prev. SDET, May – Sep 2026)</tspan></text>
+  <text x="814" y="76" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600">Oct 2026 – Present</text>
+  <text x="54" y="96" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.2">Backend APIs, AWS cloud architecture, relational/NoSQL modeling, AI integration, and CI/CD test pipelines with Allure 3.</text>
+
+  <!-- INDT -->
+  <circle cx="36" cy="138" r="4.5" fill="#A855F7"/>
+  <text x="54" y="142" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700">Software Developer <tspan fill="#D8B4FE">@ INDT</tspan><tspan fill="#64748B" font-weight="400">  (prev. Test Automation Intern, 2023 – 2025)</tspan></text>
+  <text x="814" y="142" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, Menlo, monospace" font-size="11.5">2023 – 2026</text>
+  <text x="54" y="162" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.2">Python &amp; Java automation (ADB, Pytest, Jenkins), LLM agents (tool calling, RAG, fine-tuning), and Gemini CLI code reviewer.</text>
+
+  <!-- Academia STEM -->
+  <circle cx="36" cy="204" r="4.5" fill="#6D28D9"/>
+  <text x="54" y="208" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700">R&amp;D Fellow <tspan fill="#D8B4FE">@ Academia STEM (UEA / Samsung)</tspan></text>
+  <text x="814" y="208" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, Menlo, monospace" font-size="11.5">2021 – 2023</text>
+  <text x="54" y="226" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.2">Electronic systems modeling &amp; simulation for energy efficiency, plus React Native mobile development (AppSelva).</text>
+</svg>

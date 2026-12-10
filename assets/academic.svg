@@ -1,0 +1,41 @@
+<svg viewBox="0 0 840 278" width="840" height="278" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="acadBg" x1="0" y1="0" x2="840" y2="278" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161124"/>
+      <stop offset="100%" stop-color="#101828"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="838.5" height="276.5" rx="12" fill="url(#acadBg)" stroke="#3B1E6D" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="26" y="32" fill="#A855F7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">04 // ACADEMIC &amp; RESEARCH</text>
+  <text x="814" y="32" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">CNPq Lattes CV ↗</text>
+  <line x1="26" y1="44" x2="814" y2="44" stroke="#3B1E6D" stroke-opacity="0.7"/>
+
+  <!-- Degree Header -->
+  <text x="26" y="72" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700">B.Sc. in Electronic Engineering — Universidade do Estado do Amazonas (UEA)</text>
+  <text x="814" y="72" text-anchor="end" fill="#D8B4FE" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600">2021 – 2025</text>
+
+  <!-- Highlight Box: CBEB 2026 -->
+  <rect x="26" y="86" width="788" height="44" rx="8" fill="#1F133A" stroke="#A855F7" stroke-opacity="0.6"/>
+  <rect x="38" y="99" width="78" height="18" rx="4" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="77" y="111.5" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700">CBEB 2026</text>
+  <text x="128" y="106" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">"Development of a Wearable Device Prototype for Parkinsonian Resting Tremor Monitoring"</text>
+  <text x="128" y="122" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Congresso Brasileiro de Engenharia Biomédica (SBEB, Fortaleza) · Co-author</text>
+
+  <!-- Other Research & Publications -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.2" fill="#94A3B8">
+    <circle cx="34" cy="154" r="3" fill="#A855F7"/>
+    <text x="46" y="158"><tspan fill="#E2E8F0" font-weight="600">4º ENAEPE (UEA, 2025):</tspan> Lead author &amp; presenter — multi-sensor wearable prototype for resting tremor acquisition.</text>
+
+    <circle cx="34" cy="182" r="3" fill="#A855F7"/>
+    <text x="46" y="186"><tspan fill="#E2E8F0" font-weight="600">ASAC (Amplla Editora) &amp; IV Brazilian Congress of Development (2023):</tspan> Energy-efficiency modeling &amp; simulation at UEA.</text>
+
+    <circle cx="34" cy="210" r="3" fill="#38BDF8"/>
+    <text x="46" y="214"><tspan fill="#E2E8F0" font-weight="600">Undergraduate Research (UEA, 2021–2025):</tspan> Parkinson's wearable (2024–25), virtual dynamic systems labs (2023–24), energy modeling.</text>
+
+    <circle cx="34" cy="242" r="3" fill="#38BDF8"/>
+    <text x="46" y="246"><tspan fill="#D8B4FE" font-weight="600">Selected Training:</tspan> Generative AI &amp; LLMs for NLP (96h, DSA, 2025) · Real-Time Microcontroller Systems (40h, UEA, 2024).</text>
+  </g>
+</svg>
