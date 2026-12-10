@@ -2,7 +2,7 @@
   <img src="./assets/header.svg" alt="Dério Crisóstomo — Software & Electronics Engineer" width="100%" />
 </p>
 
-Backend & Cloud Engineer at **SiDi** (Manaus, Brazil), Electronic Engineer graduated from **UEA**, and creator of **[DriveArena](https://drivearena.com.br)**. I build production APIs, AWS cloud infrastructure, and applied AI workflows — with roots in low-level C/C++, embedded systems, and quality engineering.
+Backend & Cloud Engineer at **SiDi Manaus**, Electronic Engineer graduated from **UEA**, and creator of **[DriveArena](https://drivearena.com.br)**. I build production APIs, AWS cloud infrastructure, and applied AI workflows — with roots in low-level C/C++, embedded systems, and quality engineering.
 
 Previously spent nearly 3 years at **INDT** building Python/Java automation frameworks, CI/CD pipelines, and LLM-powered developer tools. Open to software engineering opportunities and select product builds.
 
@@ -38,19 +38,21 @@ Previously spent nearly 3 years at **INDT** building Python/Java automation fram
 
 ### `03 // Experience`
 
-- **Software Developer Jr @ SiDi** *(Oct 2026 – Present · prev. SDET, May – Sep 2026)* — Backend APIs, AWS cloud architecture, relational/NoSQL database modeling, AI integration in cloud environments, and CI/CD test pipelines with Allure 3.
+- **Software Developer Jr @ SiDi Manaus** *(Oct 2026 – Present · prev. SDET, May – Sep 2026)* — Backend APIs, AWS cloud architecture, relational/NoSQL database modeling, AI integration in cloud environments, and CI/CD test pipelines with Allure 3.
 - **Software Developer @ INDT** *(May 2025 – Apr 2026 · prev. Test Automation Intern, Sep 2023 – May 2025)* — Python & Java test automation (ADB, Pytest, Jenkins), LLM agents (tool calling, RAG, fine-tuning), and an automated code reviewer integrated with Gemini CLI.
-- **R&D Fellow @ Academia STEM (UEA / Samsung)** *(Nov 2021 – Oct 2023)* — Electrical systems modeling and simulation for energy efficiency, plus React Native mobile development (AppSelva).
+- **R&D Fellow @ Academia STEM (UEA / Samsung)** *(Nov 2021 – Oct 2023)* — Electronic systems modeling and simulation for energy efficiency, plus React Native mobile development (AppSelva).
 
 ---
 
 ### `04 // Academic & Research`
 
-**B.Sc. in Electronic Engineering — Universidade do Estado do Amazonas (UEA)** · [CNPq Lattes CV ↗](http://lattes.cnpq.br/5431932179987596)
+**B.Sc. in Electronic Engineering — Universidade do Estado do Amazonas (UEA), 2021–2025** · [CNPq Lattes CV ↗](http://lattes.cnpq.br/5431932179987596)
 
-- **CBEB 2026 (Congresso Brasileiro de Engenharia Biomédica — SBEB, Fortaleza):** Co-author of *"Development of a Wearable Device Prototype for Parkinsonian Resting Tremor Monitoring"* (Sep–Oct 2026).
-- **ASAC22 (2nd Amazon STEM Academy Conference — UEA / Samsung):** Co-author of *"Modelagem e Simulação do Comportamento de Variáveis de Importância Energética na Escola Normal Superior"*.
-- **Scientific Initiation (PAIC / FAPEAM / UEA) & Academia STEM R&D:** Applied research across embedded systems, energy modeling, and software engineering.
+- **CBEB 2026 (Congresso Brasileiro de Engenharia Biomédica — SBEB, Fortaleza):** Co-author of *"Development of a Wearable Device Prototype for Parkinsonian Resting Tremor Monitoring"* (2026).
+- **4º ENAEPE (UEA, 2025):** Lead author & presenter — multi-sensor wearable prototype for Parkinsonian resting tremor data acquisition (2024–2025 Scientific Initiation Fellow).
+- **ASAC (2nd Amazon STEM Academy Conference, Amplla Editora) & IV Brazilian Congress of Development (2023):** Expanded abstract and conference presentations on modeling and simulation of energy-efficiency variables at UEA.
+- **Undergraduate Research (UEA, 2021–2025):** Multi-sensor Parkinson's wearable (2024–2025), virtual lab environments for dynamic systems simulation (2023–2024), and electronic systems for energy efficiency (2021–2022).
+- **Selected Training:** *Generative AI & LLMs for NLP* (96h, Data Science Academy, 2025) · *Real-Time Microcontroller Systems* (40h, UEA, 2024).
 
 ---
 
