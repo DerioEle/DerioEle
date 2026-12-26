@@ -48,6 +48,7 @@
 </p>
 
 <p align="center">
+  <a href="https://derioele.github.io"><img src="https://img.shields.io/badge/Portfolio-derioele.github.io-161124?style=for-the-badge&logo=githubpages&logoColor=38BDF8&labelColor=A855F7" alt="Portfolio" /></a>
   <a href="https://drivearena.com.br"><img src="https://img.shields.io/badge/DriveArena-drivearena.com.br-161124?style=for-the-badge&logo=vercel&logoColor=38BDF8&labelColor=3B1E6D" alt="DriveArena" /></a>
   <a href="https://www.linkedin.com/in/derio-crisostomo/"><img src="https://img.shields.io/badge/LinkedIn-derio--crisostomo-161124?style=for-the-badge&logo=linkedin&logoColor=D8B4FE&labelColor=3B1E6D" alt="LinkedIn" /></a>
   <a href="http://lattes.cnpq.br/5431932179987596"><img src="https://img.shields.io/badge/Lattes_CV-CNPq-161124?style=for-the-badge&logo=googlescholar&logoColor=38BDF8&labelColor=3B1E6D" alt="Lattes CV" /></a>
